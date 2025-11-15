@@ -1,0 +1,17 @@
+# Use official Eclipse Temurin OpenJDK 17 image
+FROM eclipse-temurin:17-jdk-jammy
+
+# Set working directory
+WORKDIR /app
+
+# Copy the Maven built jar into the container
+COPY target/brand-mention-tracker.jar app.jar
+
+# Expose port 8080 (as per your requirement)
+EXPOSE 8080
+
+# Set Spring Boot server port
+ENV SERVER_PORT=8080
+
+# Run the Spring Boot app
+ENTRYPOINT ["java", "-jar", "app.jar"]

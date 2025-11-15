@@ -24,4 +24,4 @@ RUN ./mvnw clean package -DskipTests
 EXPOSE 8080
 
 
-CMD ["java", "-jar", "target/brand-mention-tracker.jar app.jar"]
+CMD ["java", "-jar", "target/brand-mention-tracker-0.0.1-SNAPSHOT.jar"]
